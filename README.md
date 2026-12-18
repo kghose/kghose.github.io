@@ -4,6 +4,7 @@
 
 1. [Computery projects (finished or not)](computer-projects)
 1. [Home projects (and notes)](diy)
+1. [LEGO models](lego)
 
 # Elegant inferences
 Experiments, interpretations of experiments and mathematical theorems that I
